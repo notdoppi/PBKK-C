@@ -10,4 +10,4 @@ Dwinanda Rakhish Baley (5025241198)
 | WEEK 4 | [Latihan Stundent Attendance](https://github.com/notdoppi/PBKK-C/blob/dfb33631ad923233f853609f8e061c645bb278f4/pertemuan4/readme.md) |
 | WEEK 5 | [Latihan Membuat Student Management Application](https://github.com/notdoppi/PBKK-C/blob/dfb33631ad923233f853609f8e061c645bb278f4/pertemuan5/readme.md) |
 | WEEK 6 | [Latihan Membuat Student Registration Dengan SQL Server](https://github.com/notdoppi/PBKK-C/blob/7ce5288dba9f519abc801d1bebe3bbf3ae7b6833/pertemuan6/README.md) |
-| WEEK 7 | [Laporan Proyek: Tournament Manager (Sistem Informasi Manajemen Turnamen)]() |
+| WEEK 7 | [Laporan Proyek: Tournament Manager (Sistem Informasi Manajemen Turnamen)](https://github.com/notdoppi/PBKK-C/blob/e73698ee64d30d95ca7e551b8a1be01b68ef9596/pertemuan7/README.md) |
