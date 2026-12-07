@@ -14,14 +14,6 @@ Kelompok 2 : Dwinanda Rakhish Baley, Mirza Rifai Dhiaurrahman, dan Erlangga Rizq
 
 **Tournament Manager** adalah aplikasi desktop Windows yang dirancang untuk membantu panitia menyelenggarakan dan mengelola turnamen—khususnya turnamen *esports* (dengan contoh bawaan berformat *VALORANT Champions Tour / VLR.gg*)—mulai dari pendaftaran tim, validasi peserta, pengelolaan roster pemain, penjadwalan pertandingan (manual maupun otomatis), pembaruan skor pada papan Kanban secara *real-time*, perhitungan klasemen otomatis, ekspor laporan ke Excel/PDF, hingga *backup/restore* database.
 
-### Status Kompilasi Terakhir
-
-Pengujian kompilasi melalui `dotnet build TournamentManager.csproj --no-restore` berhasil dengan hasil:
-- **Status:** `Build succeeded`
-- **Peringatan (Warnings):** `0`
-- **Galat (Errors):** `0`
-- **Target Output:** `bin\Debug\net10.0-windows\TournamentManager.dll`
-
 ---
 
 ## 2. Teknologi dan Dependensi
