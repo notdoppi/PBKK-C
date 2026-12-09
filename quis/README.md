@@ -1,8 +1,9 @@
-# Laporan Aplikasi TIKETIN — Online Ticket Booking & Management System
-
-> Aplikasi pemesanan dan pengelolaan tiket acara berbasis web dengan arsitektur **Client-Server** menggunakan **CodeIgniter 4**, **PHP 8.2+**, **MySQL 8 / MariaDB**, dan **Bootstrap 5** sesuai **Product Requirements Document (PRD) TIKETIN v1.0**.
-
----
+# Laporan Quis Aplikasi TIKETIN — Online Ticket Booking & Management System
+| Anggota Kelompok | NRP |
+| --- | --- | 
+| Erlangga Rizqi Dwi Raswanto | 5025241179 |
+| Dwinanda Rakhish Baley | 5025241198 |
+| Mirza Rifai Dhiaurrahman | 5025241205 |
 
 ## 1. Deskripsi & Tujuan Aplikasi
 
