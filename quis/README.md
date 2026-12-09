@@ -135,6 +135,8 @@ quis/
 ## 6. Fitur & Modul yang Diimplementasikan
 
 ### A. Landing Page & Customer Portal
+![](https://github.com/notdoppi/PBKK-C/blob/68a8e98f3e404feea6244429b0e909cfbf021968/quis/gambar/Screenshot%202026-12-09%20171544.png)
+![](https://github.com/notdoppi/PBKK-C/blob/68a8e98f3e404feea6244429b0e909cfbf021968/quis/gambar/Screenshot%202026-12-09%20171608.png)
 - **Landing Page (`/`):** Hero section modern dengan preview kartu E-Ticket, *floating search bar* pencarian acara & kategori, pil kategori cepat, bagian **Event Populer**, **Event Terbaru**, dan panduan **3 Langkah Cara Kerja TIKETIN**.
 - **Katalog & Detail Acara (`/events`, `/events/{slug}`):** Pencarian, filter kategori, pengurutan (terdekat, populer, terbaru, termurah), tampilan sisa kuota live, serta kalkulator total biaya otomatis (`Subtotal + Biaya Admin − Diskon`).
 - **Booking & Payment Checkout (`/customer/bookings/{code}`):** Timer hitung mundur pembayaran, pilihan metode (QRIS, Virtual Account, E-Wallet, Transfer Bank, Konfirmasi Manual + upload bukti), serta **Payment Gateway Sandbox Simulator** yang memicu validasi webhook HMAC-SHA256 secara nyata.
