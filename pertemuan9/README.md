@@ -1,4 +1,4 @@
-# Laporan Menyeluruh — Pertemuan 9: Pengenalan Framework CodeIgniter
+# Pertemuan 9: Pengenalan Framework CodeIgniter
 
 **Nama:** Dwinanda Rakhish Baley  
 **NRP:** 5025241198  
