@@ -1,0 +1,39 @@
+<?= $this->extend('layouts/admin') ?>
+
+<?= $this->section('content') ?>
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card border-0 shadow-sm rounded-3">
+            <div class="card-header bg-primary text-white p-3">
+                <h5 class="mb-0"><i class="bi bi-tag me-2"></i>Tambah Kategori Baru</h5>
+            </div>
+            <div class="card-body p-4">
+                <form method="POST" action="<?= site_url('admin/categories/store') ?>">
+                    <?= csrf_field() ?>
+
+                    <div class="mb-3">
+                        <label for="name" class="form-label fw-semibold">Nama Kategori</label>
+                        <input type="text" id="name" name="name" class="form-control" value="<?= old('name') ?>" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="description" class="form-label fw-semibold">Deskripsi</label>
+                        <textarea id="description" name="description" class="form-control" rows="3"><?= old('description') ?></textarea>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="is_active" class="form-label fw-semibold">Status</label>
+                        <select id="is_active" name="is_active" class="form-select">
+                            <option value="1" <?= old('is_active', '1') == '1' ? 'selected' : '' ?>>Aktif</option>
+                            <option value="0" <?= old('is_active') == '0' ? 'selected' : '' ?>>Nonaktif</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Simpan Kategori</button>
+                    <a href="<?= site_url('admin/categories') ?>" class="btn btn-secondary">Kembali</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<?= $this->endSection() ?>
