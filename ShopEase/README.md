@@ -113,19 +113,19 @@ Penjelasan fitur dan implementasi teknis masing-masing modul pada aplikasi ShopE
 
 ```text
 ShopEase/
-├── app/                                       # Config, Controllers, Models, Views, Filters, Database
-├── database/db_shopease.sql                   # Export SQL database lengkap + seed data
-├── public/                                    # Document root, CSS, placeholder, uploads/
-├── tests/feature/ShopEaseFeatureTest.php      # Suite pengujian otomatis PHPUnit
-├── screenshots/                               # Tangkapan layar fitur aplikasi (01–12)
-├── laporan/                                   # Laporan implementasi per modul Hands-On
+├── app/                                       
+├── database/db_shopease.sql                   
+├── public/                                    
+├── tests/feature/ShopEaseFeatureTest.php      
+├── screenshots/                               
+├── laporan/                                   
 │   ├── Laporan_HOL_ShopEase_CodeIgniter4.md
 │   ├── Laporan_HOL_Authentication_System.md
 │   └── Laporan_HOL_Product_Management.md
-├── .env                                       # Konfigurasi environment lokal
-├── spark                                      # CLI CodeIgniter 4
-├── README.md                                  # Laporan menyeluruh aplikasi
-└── *.docx.md                                  # Dokumen PRD & Hands-On Lab acuan
+├── .env                                       
+├── spark                                      
+├── README.md                                  
+└── *.docx.md                                  
 ```
 
 ---
