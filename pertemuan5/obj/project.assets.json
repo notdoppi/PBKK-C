@@ -1015,11 +1015,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\PBKK-C\\pertemuan5\\pertemuan5.csproj",
+      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan5\\pertemuan5.csproj",
       "projectName": "pertemuan5",
-      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\PBKK-C\\pertemuan5\\pertemuan5.csproj",
+      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan5\\pertemuan5.csproj",
       "packagesPath": "C:\\Users\\nanda baley\\.nuget\\packages\\",
-      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\PBKK-C\\pertemuan5\\obj\\",
+      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan5\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\nanda baley\\AppData\\Roaming\\NuGet\\NuGet.Config",
