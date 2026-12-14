@@ -784,11 +784,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\pertemuan6\\StudentRegistration.csproj",
+      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan6\\StudentRegistration.csproj",
       "projectName": "StudentRegistration",
-      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\pertemuan6\\StudentRegistration.csproj",
+      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan6\\StudentRegistration.csproj",
       "packagesPath": "C:\\Users\\nanda baley\\.nuget\\packages\\",
-      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\pertemuan6\\obj\\",
+      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan6\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\nanda baley\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -1142,5 +1142,17 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.15 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    }
+  ]
 }
