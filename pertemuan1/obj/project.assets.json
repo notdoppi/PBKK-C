@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\PBKK-C\\pertemuan1\\hellodotnet.csproj",
+      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan1\\hellodotnet.csproj",
       "projectName": "hellodotnet",
-      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\PBKK-C\\pertemuan1\\hellodotnet.csproj",
+      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan1\\hellodotnet.csproj",
       "packagesPath": "C:\\Users\\nanda baley\\.nuget\\packages\\",
-      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\PBKK-C\\pertemuan1\\obj\\",
+      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan1\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\nanda baley\\AppData\\Roaming\\NuGet\\NuGet.Config",
