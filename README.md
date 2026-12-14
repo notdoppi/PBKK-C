@@ -15,4 +15,5 @@ Dwinanda Rakhish Baley (5025241198)
 | WEEK 10 | [MCV dan routing CI](https://github.com/notdoppi/PBKK-C/blob/04db00ff48d786b1456e609651dac33b814b939f/ShopEase/laporan/Laporan_HOL_ShopEase_CodeIgniter4.md) |
 | WEEK 11 | [Authentication System](https://github.com/notdoppi/PBKK-C/blob/04db00ff48d786b1456e609651dac33b814b939f/ShopEase/laporan/Laporan_HOL_Authentication_System.md) |
 | WEEK 12 | [Product Management Shopease](https://github.com/notdoppi/PBKK-C/blob/04db00ff48d786b1456e609651dac33b814b939f/ShopEase/laporan/Laporan_HOL_Product_Management.md) |
+| WEEK 13 | [Latihan "halo bro" Menggunakan Laravel](https://github.com/notdoppi/PBKK-C/blob/c4b7b7566fc0df629b4b04f77da9552c5f119f61/pertemuan13/README.md) |
 | QUIS / WEEK 14 | [Quis PBKK Membuat TICKETIN](https://github.com/notdoppi/QUIS-PBKK-C/blob/4e6b80bb762d5984d45ff28832ef1f0f2718fcdf/README.md) |
