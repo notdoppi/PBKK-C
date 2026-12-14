@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pertemuan3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04db00ff48d786b1456e609651dac33b814b939f")]
 [assembly: System.Reflection.AssemblyProductAttribute("pertemuan3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pertemuan3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
