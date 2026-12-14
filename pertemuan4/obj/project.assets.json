@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\pertemuan4\\pertemuan4.csproj",
+      "projectUniqueName": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan4\\pertemuan4.csproj",
       "projectName": "pertemuan4",
-      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\pertemuan4\\pertemuan4.csproj",
+      "projectPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan4\\pertemuan4.csproj",
       "packagesPath": "C:\\Users\\nanda baley\\.nuget\\packages\\",
-      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK\\pertemuan4\\obj\\",
+      "outputPath": "C:\\nanda\\ITS\\SEMESTER 5\\PBKK-temp\\pertemuan4\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\nanda baley\\AppData\\Roaming\\NuGet\\NuGet.Config",
